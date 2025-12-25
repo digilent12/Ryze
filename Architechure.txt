@@ -1,0 +1,20 @@
+
+Compares Element and Element Event to Previous
+ 
+
+Gets Current Element Info
+
+
+Filters To Human Design
+
+
+Creates Spoken Element
+
+
+Compares Spoken Element to Previous Spoken Element
+
+
+Speaks Element To User
+
+
+Waits For Next Message From Windows
